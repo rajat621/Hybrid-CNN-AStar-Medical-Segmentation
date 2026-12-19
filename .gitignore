@@ -1,0 +1,9 @@
+data/
+checkpoints/
+*.pth
+*.pt
+*.nii
+*.nii.gz
+.ipynb_checkpoints/
+outputs/
+.env
